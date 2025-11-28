@@ -1,6 +1,6 @@
-# Grysell Orozco - Portafolio de Proyectos
+# Grissel Orozco - Portafolio de Proyectos
 
-¡Bienvenido a mi repositorio! Soy **Grysell Orozco**, estudiante de **Ingeniería en Sistemas**. A lo largo de mi formación académica he adquirido habilidades en diversos lenguajes de programación y tecnologías. Este repositorio contiene algunos de los proyectos en los que he trabajado, los cuales demuestran mi progreso y aprendizaje práctico.
+¡Bienvenido a mi repositorio! Soy **Grissel Orozco**, estudiante de **Ingeniería en Sistemas**. A lo largo de mi formación académica he adquirido habilidades en diversos lenguajes de programación y tecnologías. Este repositorio contiene algunos de los proyectos en los que he trabajado, los cuales demuestran mi progreso y aprendizaje práctico.
 
 ## 🚀 Habilidades
 
@@ -70,6 +70,6 @@ Actualmente, estoy trabajando en mejorar mis habilidades en áreas clave para mi
 
 Si tienes alguna pregunta o quieres saber más sobre mis proyectos, no dudes en contactarme:
 
-**Correo electrónico**: grysel.orozco@email.com
+**Correo electrónico**: gryssel.orozco@email.com
 
 ¡Gracias por visitar mi repositorio! Estoy siempre abierto a comentarios y sugerencias para mejorar y aprender más.
